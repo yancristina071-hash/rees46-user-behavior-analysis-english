@@ -156,7 +156,32 @@ The client **adopted the recommendation**, rolled out the experiment **platform-
 
 ---
 
-## 7. Methodology
+## 7. Key Business Metrics Summary
+
+The following table consolidates the core metrics from the full analysis, with professional assessment of their business implications:
+
+| Metric | Value | Professional Assessment & Insight |
+|--------|-------|----------------------------------|
+| **Total Users** | 5,316,649 | Combined user base spanning purchasers and browsing visitors |
+| **L2P Conversion Rate** | 13.1% | Notable upper-funnel attrition from browsing to purchase, indicating room for engagement optimization |
+| **View-to-Cart CV** | 15.2% | **Critical friction point**; cart addition represents the highest drop-off stage in the conversion funnel |
+| **Cart-to-Purchase CV** | 86.4% | Strong purchase intent at the bottom of funnel; conversion accelerates significantly post-cart |
+| **New User M2 Retention** | 26.3% | Below-benchmark first-month retention; highlights the need for structured onboarding and early engagement |
+| **Repeat Buyer Ratio** | 36.8% | Indicates a moderate returning customer base, consistent with session-based behavioral patterns |
+| **Purchaser M2 Retention** | 73.7% | Solid month-over-month retention among purchasers; however, 26.3% churn signals opportunity for targeted win-back initiatives |
+| **HVU GMV Concentration** | 79.3% | Pronounced Pareto effect—revenue is heavily concentrated within the highest-value user segment |
+| **HVU ARPPU Multiple** | 52.9× | **52.9× spending gap** between high-value and average users, underscoring the strategic importance of VIP-tier retention |
+| **Promo GMV Multiple** | ~7× | Strong promotion-driven GMV uplift, demonstrating high elasticity to time-bound marketing levers |
+| **Repurchase Model AUC** | 0.799 | Robust predictive accuracy; validated against data leakage for reliable deployment |
+| **Active SKUs** | 160,594 | Total distinct SKUs with at least one transaction record |
+| **SKU Head Concentration** | 676 SKUs → 80% | Pronounced head effect—80% of revenue is driven by only 676 SKUs, while the long tail remains largely dormant |
+| **Brand Leader (Apple)** | $236.6M | High-value electronics dominate total revenue contribution |
+| **Hit-Product Model AUC** | 0.904 | Highly predictive; validated with time-based train-test split to ensure forward-looking reliability |
+| **High-Risk SKU Ratio** | 6.3% | SKUs exhibiting high demand volatility; flagged for prioritized safety stock planning to prevent stockouts |
+
+---
+
+## 8. Methodology
 
 ### AARRR Framework Application
 
@@ -180,7 +205,7 @@ The client **adopted the recommendation**, rolled out the experiment **platform-
 
 ---
 
-## 8. Recommendations Summary
+## 9. Recommendations Summary
 
 | Priority | Action | Expected Impact | Effort |
 |----------|--------|----------------|--------|
